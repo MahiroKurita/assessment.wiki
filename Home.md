@@ -5,4 +5,4 @@
 あなたの名前を入力して、診断するボタンをおしてください。
 ## 診断結果
 
-[https://github.com/MahiroKurita/assessment.wiki.git](Results)
+[こちら](https://github.com/MahiroKurita/assessment.wiki.git)
